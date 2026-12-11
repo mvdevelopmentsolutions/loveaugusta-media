@@ -22,3 +22,4 @@ Claude delivers 10 days at a time and sends the next 10 days on day 8.
 | Date | 12:15 PM | 6:15 PM |
 |---|---|---|
 | Fri Dec 11 | Partridge Inn | The Fire of 1916 |
+| Sat Dec 12 | Bon Air Hotel | Brahe House |
