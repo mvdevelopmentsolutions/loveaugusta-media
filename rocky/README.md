@@ -23,3 +23,11 @@ Claude delivers 10 days at a time and sends the next 10 days on day 8.
 |---|---|---|
 | Fri Dec 11 | Partridge Inn | The Fire of 1916 |
 | Sat Dec 12 | Bon Air Hotel | Brahe House |
+| Sun Dec 13 | Graniteville Mill | Camp Gordon's WWII prisoners |
+| Mon Dec 14 | The Rock House, Thomson | Enterprise Mill |
+| Tue Dec 15 | Oliver General Hospital | Kiokee Baptist Church |
+| Wed Dec 16 | Wilkes County Courthouse | Aiken Training Track |
+| Thu Dec 17 | When Louisville was the capital | Georgia Railroad Bank |
+| Fri Dec 18 | Barnwell sundial | Hopelands Gardens |
+| Sat Dec 19 | Waynesboro bird dogs | Battle of Kettle Creek |
+| Sun Dec 20 | Aiken County, born in 1871 | Fitzpatrick Hotel |
