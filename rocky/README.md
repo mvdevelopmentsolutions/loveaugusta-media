@@ -2,10 +2,9 @@
 
 Claude makes the content. Rocky posts it.
 
-Each day has its own folder, `rocky/YYYY-MM-DD/`. Each folder holds two reels:
+Each day has its own folder, `rocky/YYYY-MM-DD/`. Post one reel a day, following the Schedule table below. Folders hold:
 
-- `1-<topic>.mp4`: first post of the day, suggested for 12:15 PM Eastern
-- `2-<topic>.mp4`: second post of the day, suggested for 6:15 PM Eastern
+- `<number>-<topic>.mp4`: the reel
 - a `.txt` file with the same name: the caption to paste exactly as written, for Facebook, Instagram and TikTok
 
 Every caption already has 5 hashtags, which is Instagram's limit, so don't add any.
@@ -17,17 +16,19 @@ The facts in every reel have been checked against at least two sources, and the 
 
 Claude delivers 10 days at a time and sends the next 10 days on day 8.
 
-## Schedule
+## Schedule: one post a day (from Dec 16)
 
-| Date | 12:15 PM | 6:15 PM |
+Post one reel a day at 12:15 PM Eastern. Use the file listed here, even if its folder has a different date. If something was already scheduled under the old two-a-day plan, keep only the one listed for that day.
+
+| Date | Reel | File in `rocky/` |
 |---|---|---|
-| Fri Dec 11 | Partridge Inn | The Fire of 1916 |
-| Sat Dec 12 | Bon Air Hotel | Brahe House |
-| Sun Dec 13 | Graniteville Mill | Camp Gordon's WWII prisoners |
-| Mon Dec 14 | The Rock House, Thomson | Enterprise Mill |
-| Tue Dec 15 | Oliver General Hospital | Kiokee Baptist Church |
-| Wed Dec 16 | Wilkes County Courthouse | Aiken Training Track |
-| Thu Dec 17 | When Louisville was the capital | Georgia Railroad Bank |
-| Fri Dec 18 | Barnwell sundial | Hopelands Gardens |
-| Sat Dec 19 | Waynesboro bird dogs | Battle of Kettle Creek |
-| Sun Dec 20 | Aiken County, born in 1871 | Fitzpatrick Hotel |
+| Wed Dec 16 | Wilkes County Courthouse | `2026-12-16/1-wilkes-courthouse.mp4` |
+| Thu Dec 17 | When Louisville was the capital | `2026-12-17/1-louisville-capital.mp4` |
+| Fri Dec 18 | Barnwell sundial | `2026-12-18/1-barnwell-sundial.mp4` |
+| Sat Dec 19 | Waynesboro bird dogs | `2026-12-19/1-waynesboro-bird-dogs.mp4` |
+| Sun Dec 20 | Aiken County, born in 1871 | `2026-12-20/1-aiken-county.mp4` |
+| Mon Dec 21 | Enterprise Mill | `2026-12-21/1-enterprise-mill.mp4` |
+| Tue Dec 22 | Georgia Railroad Bank | `2026-12-17/2-georgia-railroad-bank.mp4` |
+| Wed Dec 23 | Hopelands Gardens | `2026-12-18/2-hopelands-gardens.mp4` |
+| Thu Dec 24 | Battle of Kettle Creek | `2026-12-19/2-kettle-creek.mp4` |
+| Fri Dec 25 | Fitzpatrick Hotel | `2026-12-20/2-fitzpatrick-hotel.mp4` |
