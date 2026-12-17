@@ -41,3 +41,4 @@ Post one reel a day at 12:15 PM Eastern. Use the file listed here, even if its f
 | Fri Jan 1 | Jenkins County | `2027-01-01/1-jenkins-county.mp4` |
 | Sat Jan 2 | Old Richmond Academy | `2027-01-02/1-old-academy.mp4` |
 | Sun Jan 3 | Washington County Courthouse | `2027-01-03/1-washington-courthouse.mp4` |
+| Mon Jan 4 | Screven County seat | `2027-01-04/1-screven-county-seat.mp4` |
