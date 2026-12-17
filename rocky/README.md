@@ -32,3 +32,12 @@ Post one reel a day at 12:15 PM Eastern. Use the file listed here, even if its f
 | Wed Dec 23 | Hopelands Gardens | `2026-12-18/2-hopelands-gardens.mp4` |
 | Thu Dec 24 | Battle of Kettle Creek | `2026-12-19/2-kettle-creek.mp4` |
 | Fri Dec 25 | Fitzpatrick Hotel | `2026-12-20/2-fitzpatrick-hotel.mp4` |
+| Sat Dec 26 | Cross at Fort Augusta | `2026-12-26/1-fort-augusta-cross.mp4` |
+| Sun Dec 27 | Warren County Courthouse | `2026-12-27/1-warren-courthouse.mp4` |
+| Mon Dec 28 | 1916 Post Office | `2026-12-28/1-post-office-1916.mp4` |
+| Tue Dec 29 | Burke County Courthouse | `2026-12-29/1-burke-courthouse.mp4` |
+| Wed Dec 30 | Edgefield face jugs | `2026-12-30/1-edgefield-face-jugs.mp4` |
+| Thu Dec 31 | Old Government House | `2026-12-31/1-gov-house.mp4` |
+| Fri Jan 1 | Jenkins County | `2027-01-01/1-jenkins-county.mp4` |
+| Sat Jan 2 | Old Richmond Academy | `2027-01-02/1-old-academy.mp4` |
+| Sun Jan 3 | Washington County Courthouse | `2027-01-03/1-washington-courthouse.mp4` |
