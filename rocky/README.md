@@ -43,3 +43,5 @@ Post one reel a day at 12:15 PM Eastern. Use the file listed here, even if its f
 | Sun Jan 3 | Washington County Courthouse | `2027-01-03/1-washington-courthouse.mp4` |
 | Mon Jan 4 | Screven County seat | `2027-01-04/1-screven-county-seat.mp4` |
 | Tue Jan 5 | Taliaferro County Courthouse | `2027-01-05/1-taliaferro-courthouse.mp4` |
+| Wed Jan 6 | Hancock County Courthouse | `2027-01-06/1-hancock-courthouse.mp4` |
+| Thu Jan 7 | Lincoln County Courthouse | `2027-01-07/1-lincoln-courthouse.mp4` |
